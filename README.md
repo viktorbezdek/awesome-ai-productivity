@@ -364,6 +364,7 @@
 | [Context7](https://github.com/upstash/context7) | Up-to-date library documentation — never work with stale docs again. Supports 8,500+ libraries. |
 | [claude-context-local](https://github.com/claude-context-local) | Local code search MCP — semantic search across your codebase without sending code to the cloud. |
 | [claude-context-mode](https://github.com/claude-context-mode) | Output compression via MCP — reduce context window usage by up to 95%. |
+| [IndieAPIs](https://indieapis.com/docs) | Hosted Streamable HTTP MCP server for discovering, testing, and calling REST APIs with one API key and monthly spending caps. |
 
 ---
 
