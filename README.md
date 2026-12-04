@@ -347,6 +347,7 @@
 | Server | Description |
 |--------|-------------|
 | [@modelcontextprotocol/server-github](https://www.npmjs.com/package/@modelcontextprotocol/server-github) | GitHub API integration — repository management, issues, PRs, and file operations. |
+| [Emisar](https://emisar.dev/docs/mcp-reference) | MCP access to policy-checked infrastructure actions, with self-hosted runners, human approvals and audit records. |
 | [stt-mcp-server-linux](https://github.com/marcindulak/stt-mcp-server-linux) | Push-to-talk speech transcription for Linux — voice-to-text input for Claude Code. |
 | [VoiceMode MCP](https://github.com/mbailey/voicemode) | Natural voice conversations with Claude using OpenAI-compatible speech services. |
 
