@@ -276,6 +276,7 @@
 | [open-claude-cowork](https://github.com/ComposioHQ/open-claude-cowork) | Open-source Claude Cowork with 500+ SaaS app integrations via Composio — email, CRM, project management. |
 | [b2b-project-shipper](https://github.com/ccplugins/awesome-claude-code-plugins/blob/main/plugins/b2b-project-shipper) | B2B project delivery automation — scoping, milestones, client communication. |
 | [growth-hacker](https://github.com/ccplugins/awesome-claude-code-plugins/blob/main/plugins/growth-hacker) | Growth engineering — experiment design, funnel optimization, retention analysis. |
+| [Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin) | Claude Code plugin with 32 skills and a hosted MCP for market monitoring, LinkedIn scheduling after approval, offer-specific prospect qualification, and sales opportunity tracking. |
 | [seomachine](https://github.com/seomachine/seomachine) | SEO-optimized content workspace — keyword research, content creation, and rank tracking. |
 
 ---
