@@ -354,6 +354,7 @@
 
 | Server | Description |
 |--------|-------------|
+| [Altworthy MCP](https://github.com/robertkeus/altworthy-mcp) | Find replacements for Big Tech apps and compare ownership, pricing and licenses using dated sources. |
 | [Google Drive MCP](https://github.com/modelcontextprotocol/servers) | Google Drive file access and search — read documents, spreadsheets, and presentations. |
 | [Slack MCP](https://github.com/modelcontextprotocol/servers) | Slack channel management and messaging — read channels, send messages, search history. |
 
