@@ -356,6 +356,7 @@
 |--------|-------------|
 | [Google Drive MCP](https://github.com/modelcontextprotocol/servers) | Google Drive file access and search — read documents, spreadsheets, and presentations. |
 | [Slack MCP](https://github.com/modelcontextprotocol/servers) | Slack channel management and messaging — read channels, send messages, search history. |
+| [obop MCP](https://github.com/SpaceCorps/obop) | Search CRM leads, review draft invoices and request human approval before posting them from Claude Code. |
 
 ### Development Tools
 
